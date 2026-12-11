@@ -45,4 +45,3 @@ Data type: `Optional[String[1]]`
 
 
 Default value: `undef`
-
