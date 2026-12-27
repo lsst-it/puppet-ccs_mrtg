@@ -1,7 +1,7 @@
 # MANAGED BY MODULESYNC
 # https://voxpupuli.org/docs/updating-files-managed-with-modulesync/
 
-FROM ruby:4.0
+FROM ruby:4.1
 
 WORKDIR /opt/puppet
 
